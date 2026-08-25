@@ -1,3 +1,5 @@
+
+
 # ik8s
 k8s多集群管理平台
 
@@ -16,9 +18,10 @@ Python 3.7
 8.集群监控  
 
 
+
 ## 截图：  
 集群导入  
-![1](https://github.com/YangDevops/ik8s/blob/main/images/1.png)
+![1](https://raw.githubusercontent.com/YangDevops/ik8s/main/images/1.png)
 
 webkubectl  
-![2](https://github.com/YangDevops/ik8s/blob/main/images/2.png)
+![2](https://raw.githubusercontent.com/YangDevops/ik8s/main/images/2.png)
